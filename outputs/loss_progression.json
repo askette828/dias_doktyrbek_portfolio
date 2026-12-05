@@ -1,0 +1,62 @@
+[
+  {
+    "epoch": 1,
+    "phase": "general-English + Meditations",
+    "loss": 6.012181758880615,
+    "learning_rate": 0.0020000000949949026
+  },
+  {
+    "epoch": 2,
+    "phase": "general-English + Meditations",
+    "loss": 4.05112886428833,
+    "learning_rate": 0.0019600000232458115
+  },
+  {
+    "epoch": 3,
+    "phase": "general-English + Meditations",
+    "loss": 3.9114303588867188,
+    "learning_rate": 0.001920799957588315
+  },
+  {
+    "epoch": 4,
+    "phase": "general-English + Meditations",
+    "loss": 3.8648359775543213,
+    "learning_rate": 0.001882383949123323
+  },
+  {
+    "epoch": 5,
+    "phase": "Meditations fine-tune",
+    "loss": 3.969740629196167,
+    "learning_rate": 0.0010000000474974513
+  },
+  {
+    "epoch": 6,
+    "phase": "Meditations fine-tune",
+    "loss": 3.870905876159668,
+    "learning_rate": 0.0009500000160187483
+  },
+  {
+    "epoch": 7,
+    "phase": "Meditations fine-tune",
+    "loss": 3.750248908996582,
+    "learning_rate": 0.0009025000035762787
+  },
+  {
+    "epoch": 8,
+    "phase": "Meditations fine-tune",
+    "loss": 3.6457040309906006,
+    "learning_rate": 0.0008573749801144004
+  },
+  {
+    "epoch": 9,
+    "phase": "Meditations fine-tune",
+    "loss": 3.597214937210083,
+    "learning_rate": 0.0008145062602125108
+  },
+  {
+    "epoch": 10,
+    "phase": "Meditations fine-tune",
+    "loss": 3.5644936561584473,
+    "learning_rate": 0.0007737809210084379
+  }
+]

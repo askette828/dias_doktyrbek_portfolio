@@ -3,3 +3,6 @@
 .Rproj.user
 
 **/*.quarto_ipynb
+.venv/
+saved_files/
+outputs/austen_model.weights.h5
